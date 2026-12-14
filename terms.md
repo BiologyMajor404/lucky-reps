@@ -44,7 +44,7 @@ The Developer may add, improve or change features. If a paid feature you bought 
 
 ## 6. One-time purchase
 
-Premium is also available as a one-time purchase. It is paid once, has no fixed term, no repeat payments and no auto-renewal. It is tied to your store account and can be restored on another device with the same store account using "Restore purchases". Checking a purchase uses the store and the purchase service named in the Privacy Policy. The Developer does not promise that the App will work on all future versions of iOS or Android. The Developer may stop developing or distributing the App; downloading it again may then become impossible. Your statutory rights remain unaffected.
+Premium is also available as a one-time purchase. It is paid once and is valid for as long as the App is in operation; there are no repeat payments and no auto-renewal. It is tied to your store account and can be restored on another device with the same store account using "Restore purchases". Checking a purchase uses the store and the purchase service named in the Privacy Policy. The Developer does not promise that the App will work on all future versions of iOS or Android. The Developer may stop developing or distributing the App; downloading it again may then become impossible. Your statutory rights remain unaffected.
 
 ## 7. Payments and refunds
 
